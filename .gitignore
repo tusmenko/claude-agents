@@ -1,0 +1,19 @@
+# Secrets
+.credentials.json
+
+# Runtime / ephemeral
+history.jsonl
+mcp-needs-auth-cache.json
+debug/
+cache/
+shell-snapshots/
+session-env/
+backups/
+file-history/
+plans/
+
+# Downloaded plugin content (like node_modules)
+plugins/marketplaces/
+
+# Per-project conversation context
+projects/
